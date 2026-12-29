@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it and include the commit you used.
+type: software
+title: GitHub to Telegram
+authors:
+- family-names: Choudhari
+  given-names: Dhruvang
+  orcid: https://orcid.org/0009-0001-6069-9410
+  website: https://www.dhruvang.me/
+abstract: A Python monitor that polls GitHub repositories and sends summaries of the latest commits to Telegram.
+repository-code: https://github.com/0xDhruvang/github-telegram-bot
+url: https://www.dhruvang.me/projects#github-telegram-bot
